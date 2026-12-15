@@ -168,23 +168,19 @@ Incoming data is validated, scaled, and passed to the trained Random Forest mode
 
 The following screenshots demonstrate the application's execution, API functionality, prediction results, and input validation.
 
-### 1. Application Startup
-
-![Application Startup](screenshots/01_app_start.png)
-
-### 2. Welcome Endpoint
+### 1. Welcome Endpoint
 
 ![Welcome Endpoint](screenshots/02_welcome.png)
 
-### 3. API Health Check
+### 2. API Health Check
 
 ![Health Check](screenshots/03_health.png)
 
-### 4. Model Information
+### 3. Model Information
 
 ![Model Information](screenshots/04_model_info.png)
 
-### 5. Prediction Results
+### 4. Prediction Results
 
 **No Diabetes Prediction**
 
@@ -194,7 +190,7 @@ The following screenshots demonstrate the application's execution, API functiona
 
 ![Diabetes Detected](screenshots/06_diabetes_detected.png)
 
-### 6. Input Validation Testing
+### 5. Input Validation Testing
 
 **Invalid BMI Input**
 
