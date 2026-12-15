@@ -6,7 +6,7 @@ from app.model_loader import model, scaler
 from app.schemas import PatientData
 
 app = FastAPI(
-    title="GlucoSense",
+    title="DiaPredict",
     description="AI-Based Diabetes Classification Service",
     version="1.0.0",
     docs_url=None,
@@ -19,8 +19,8 @@ app = FastAPI(
 @app.get("/")
 def home():
     return {
-        "project": "GlucoSense",
-        "message": "Welcome to GlucoSense - Smarter Insights, Better Health!",
+        "project": "DiaPredict",
+        "message": "Welcome to DiaPredict - Smarter Insights, Better Health!",
         "service": "Diabetes Classification API",
         "status": "Active"
     }
@@ -30,7 +30,7 @@ def home():
 @app.get("/health")
 def health_check():
     return {
-        "service": "GlucoSense",
+        "service": "DiaPredict",
         "health": "Operational",
         "model_loaded": model is not None
     }
@@ -40,7 +40,7 @@ def health_check():
 @app.get("/model")
 def model_details():
     return {
-        "project": "GlucoSense",
+        "project": "DiaPredict",
         "algorithm": type(model).__name__,
         "purpose": "Diabetes Classification",
         "status": "Ready" if model is not None else "Unavailable"
@@ -62,7 +62,7 @@ def predict(patient: PatientData):
 
     # Return classification result
     return {
-        "project": "GlucoSense",
+        "project": "DiaPredict",
         "algorithm": type(model).__name__,
         "result": {
             "prediction": int(result),
